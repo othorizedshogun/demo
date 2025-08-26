@@ -1,0 +1,6 @@
+streamlit
+python-chess
+torch
+Pillow
+huggingface_hub
+numpy
